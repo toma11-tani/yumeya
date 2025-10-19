@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="中華カフェ夢屋 - 厳選された身体に優しいシュウマイと本格中華料理をお楽しみください">
+    <title>中華カフェ 夢屋 | Chinese Cafe YUMEYA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="chinese_cafe_yumeya.svg" alt="中華カフェ夢屋">
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">
+                        <img src="menu-white.svg" alt="" class="nav-icon">
+                        <span>ホーム</span>
+                    </a></li>
+                    <li><a href="#menu" class="nav-link">
+                        <img src="course-white.svg" alt="" class="nav-icon">
+                        <span>メニュー</span>
+                    </a></li>
+                    <li><a href="#features" class="nav-link">
+                        <img src="news-white.svg" alt="" class="nav-icon">
+                        <span>こだわり</span>
+                    </a></li>
+                    <li><a href="#shop" class="nav-link">
+                        <img src="cart-white.svg" alt="" class="nav-icon">
+                        <span>オンラインショップ</span>
+                    </a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="メニュー">
+                <img src="menu-open.svg" alt="メニューを開く" class="menu-icon-open">
+                <img src="menu-close.svg" alt="メニューを閉じる" class="menu-icon-close">
+            </button>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="hero-img1.png" alt="こだわりのシュウマイ">
+                <div class="hero-content">
+                    <h1 class="hero-title">身体に優しい本格中華</h1>
+                    <p class="hero-subtitle">厳選された食材で作る、心温まる味わい</p>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="hero-img2.png" alt="エビチリ">
+                <div class="hero-content">
+                    <h1 class="hero-title">彩り豊かな中華料理</h1>
+                    <p class="hero-subtitle">目でも楽しめる美しい一皿</p>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="hero-img3.png" alt="可愛いシュウマイ">
+                <div class="hero-content">
+                    <h1 class="hero-title">笑顔あふれる食卓を</h1>
+                    <p class="hero-subtitle">家族みんなで楽しめる優しい味</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <button class="hero-dot active" data-slide="0"></button>
+            <button class="hero-dot" data-slide="1"></button>
+            <button class="hero-dot" data-slide="2"></button>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- メニューセクション -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <img src="yumeya-orange.svg" alt="夢屋" class="section-logo">
+                <h2 class="section-title">メニュー</h2>
+                <p class="section-subtitle">MENU</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="hero-img1.png" alt="シュウマイ">
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">こだわりのシュウマイ</h3>
+                        <p class="menu-description">厳選された身体に優しい食材を使用した、当店自慢のシュウマイです。</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="hero-img2.png" alt="エビチリ">
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">プリプリエビチリ</h3>
+                        <p class="menu-description">新鮮なエビを使用した、彩り豊かで食欲をそそる一品です。</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="sec02-img02.jpg" alt="中華料理">
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">本格中華コース</h3>
+                        <p class="menu-description">季節の食材を活かした、バラエティ豊かなコース料理をご用意しています。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- こだわりセクション1 -->
+    <section class="section feature-section feature-reverse">
+        <div class="container">
+            <div class="feature-content">
+                <div class="feature-text">
+                    <img src="sec01-caption.png" alt="キャプション" class="feature-caption">
+                    <h2 class="feature-title">#厳選された身体に優しいシュウマイ!</h2>
+                    <p class="feature-description">
+                        当店のシュウマイは、厳選された新鮮な食材のみを使用しています。
+                        化学調味料を極力使わず、素材本来の味を大切にした優しい味わいが特徴です。
+                        一つ一つ丁寧に手作りされたシュウマイは、お子様からご年配の方まで安心してお召し上がりいただけます。
+                    </p>
+                </div>
+                <div class="feature-image">
+                    <img src="sec02-img01.jpg" alt="厳選されたシュウマイ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- こだわりセクション2 -->
+    <section class="section feature-section" id="features">
+        <div class="container">
+            <div class="feature-content">
+                <div class="feature-image">
+                    <img src="sec03-img01.jpg" alt="テイクアウト">
+                </div>
+                <div class="feature-text">
+                    <img src="sec03-caption.png" alt="キャプション" class="feature-caption">
+                    <h2 class="feature-title">#テイクアウトも可能♪</h2>
+                    <p class="feature-description">
+                        ご自宅でも当店の味をお楽しみいただけるよう、テイクアウトサービスをご用意しております。
+                        お電話でのご予約も承っておりますので、お気軽にお問い合わせください。
+                        ご家族やご友人との楽しいひとときに、夢屋の中華料理をぜひご利用ください。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- オンラインショップセクション -->
+    <section class="section shop-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <img src="cart-orange.svg" alt="カート" class="section-icon">
+                <h2 class="section-title">オンラインショップ</h2>
+                <p class="section-subtitle">ONLINE SHOP</p>
+            </div>
+            <div class="shop-content">
+                <div class="shop-image">
+                    <img src="online-shop-pc.png" alt="オンラインショップ">
+                </div>
+                <div class="shop-text">
+                    <h3>ご自宅で夢屋の味を</h3>
+                    <p>当店の人気商品をオンラインでご購入いただけます。全国どこでも夢屋の味をお届けします。</p>
+                    <a href="#" class="btn btn-primary">オンラインショップへ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SNSセクション -->
+    <section class="section sns-section">
+        <div class="container">
+            <div class="section-header">
+                <img src="instagram.svg" alt="Instagram" class="section-icon">
+                <h2 class="section-title">Instagram</h2>
+                <p class="section-subtitle">最新情報をチェック</p>
+            </div>
+            <div class="sns-content">
+                <img src="follow_yumeya.svg" alt="Follow Yumeya" class="follow-logo">
+                <p class="sns-text">日々のメニューや季節の限定商品など、最新情報をInstagramで発信中!</p>
+                <a href="#" class="btn btn-outline">Instagramをフォロー</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="chinese_cafe_yumeya.svg" alt="中華カフェ夢屋">
+                </div>
+                <div class="footer-info">
+                    <h3>店舗情報</h3>
+                    <p>〒000-0000 東京都○○区○○ 1-2-3</p>
+                    <p>TEL: 03-0000-0000</p>
+                    <p>営業時間: 11:00 - 21:00</p>
+                    <p>定休日: 水曜日</p>
+                </div>
+                <div class="footer-links">
+                    <h3>リンク</h3>
+                    <ul>
+                        <li><a href="#menu">メニュー</a></li>
+                        <li><a href="#features">こだわり</a></li>
+                        <li><a href="#shop">オンラインショップ</a></li>
+                        <li><a href="#">アクセス</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 中華カフェ 夢屋 All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- トップへ戻るボタン -->
+    <button class="to-top" id="toTop" aria-label="トップへ戻る">
+        <img src="to-top.svg" alt="トップへ">
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
